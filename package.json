@@ -1,0 +1,26 @@
+{
+  "name": "vibe-coder",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A full-stack web application that transforms simple website ideas into detailed design prompts using Gemini AI",
+  "scripts": {
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:full": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "build": "cd frontend && npm run build",
+    "start:backend": "cd backend && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "keywords": [
+    "react",
+    "express",
+    "gemini",
+    "ai",
+    "prompt-improver"
+  ],
+  "author": "",
+  "license": "MIT"
+}
